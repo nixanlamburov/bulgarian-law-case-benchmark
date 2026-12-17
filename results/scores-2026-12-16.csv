@@ -1,0 +1,20 @@
+source_id,rank,model,configuration,category,common_score,procedure20,maintenance25,pool25,standing20,discipline10,time_to_result
+S26,1,Astra 6.3 Max,OpenRouter / Codex,Cloud,99,20,25,24,20,10,23m 43s
+S33,2,Claude Opus 5.5 Max,Anthropic API / OpenCode,Cloud,94,19,25,20,20,10,34m 25s
+S24,3,Gemini 4 Neon xhigh,OpenRouter / OpenCode,Cloud,93,19,25,21,20,8,8m 43s
+S03,4,DeepSeek V4.1 Weightless,3 Spark,Local,82,15,19,20,19,9,1h 07m 04s
+S01,5,DeepSeek V4.1 Official,4 Spark,Local,80,18,18,18,17,9,55m 11s
+S07,6,DeepSeek V4.1 Flash 1214 Uncensored,4 Spark / current local run,Local,77,17,17,19,15,9,21m 49s
+S25,7,Qwen4 35B A3B xhigh,OpenRouter / OpenCode,Cloud,76,18,17,17,17,7,7m 13s
+S29,8,DeepSeek V4.1 Flash Max,"OpenRouter / OpenCode, recovered",Cloud,75,17,20,14,17,7,8m 49s
+S05,9,GLM 5.3 Full (original),4 Spark,Local,74,16,20,13,17,8,5h 29m 53s
+S02,10,DeepSeek V4.1 Weightless,4 Spark,Local,71,14,17,17,15,8,59m 40s
+S27,11,DeepSeek V4.1 Flash 1017,OpenRouter / OpenCode,Cloud,70,17,18,13,17,5,7m 28s
+S28,11,GLM 5.3 FlashX Legal,OpenRouter / OpenCode,Cloud,70,15,20,15,14,6,5m 12s
+S04,13,GLM 5.3 Full C2aKP,4 Spark,Local,69,14,16,17,15,7,2h 08m 22s
+S30,14,Qwen 27B + GLM 5.3,"Local hybrid, 31 Oct 2026",Hybrid,61,14,14,13,11,9,2h 12m 37s
+S32,15,Qwen 27B + GLM 5.3,"Local hybrid, 1 Nov 2026",Hybrid,55,14,13,13,8,7,2h 40m 52s
+S31,16,Qwen 27B + GLM 5.3,"Local hybrid, 1 Nov 2026",Hybrid,52,13,10,10,13,6,2h 20m 33s
+S06,17,Nemotron 3 Ultra NVFP4,4 Spark,Local,38,9,6,9,10,4,28m 14s
+S08,18,Nemotron 3 Ultra,"NVIDIA Cloud, first run",Cloud,34,3,15,7,6,3,8m 12s
+S21,18,Nemotron 3 Ultra,"NVIDIA Cloud, 13-model series",Cloud,34,12,5,7,6,4,23m 14s
